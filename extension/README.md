@@ -8,15 +8,25 @@ Chrome Extension built with Plasmo for generating AI-powered Spotify playlists.
 
 - Node.js 18+
 - npm or yarn
+- **Windows 用户**：可能需要 Visual Studio Build Tools（见下方说明）
 
 ### Installation
 
 1. Install dependencies:
 ```bash
+cd extension
 npm install
 # or
 yarn install
 ```
+
+**Windows 安装问题？**
+
+如果遇到 `@parcel/watcher` 编译错误，请参考 [TROUBLESHOOTING.md](./TROUBLESHOOTING.md)
+
+**快速解决方案：**
+- 方案 1（推荐）：安装 [Visual Studio Build Tools](https://visualstudio.microsoft.com/downloads/#build-tools-for-visual-studio-2022)，选择 "Desktop development with C++"
+- 方案 2（临时）：运行 `npm install --ignore-scripts`（可能影响文件监听功能）
 
 2. Create a `.env.local` file (optional):
 ```env
